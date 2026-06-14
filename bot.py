@@ -7,7 +7,8 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "ВАШ_ТОКЕН_ЗДЕСЬ"  # Получить у @BotFather
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # ── Контент ──────────────────────────────────────────────────────────────────
 
